@@ -1,16 +1,62 @@
-# React + Vite
+# Portfólio Pessoal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal desenvolvido para apresentar meus projetos, conhecimentos técnicos e minha evolução como desenvolvedor de software.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O objetivo deste projeto é construir um portfólio moderno, responsivo e interativo, aplicando na prática meus conhecimentos em desenvolvimento front-end.
 
-## React Compiler
+## Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
+- React Router
+- Git e GitHub
 
-## Expanding the ESLint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Sistema de rotas
+- Configuração de temas claro e escuro
+- Animações personalizadas
+- Estilos reutilizáveis
+- Estrutura preparada para responsividade
+
+## Status do projeto
+
+Em desenvolvimento.
+
+## Como executar localmente
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/Izaac-eduardo/portfolio.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd portfolio
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie a aplicação:
+
+```bash
+npm run dev
+```
+
+## Autor
+
+**Izaac Eduardo Soares**
+
+Estudante de Análise e Desenvolvimento de Sistemas.
+
+[GitHub](https://github.com/Izaac-eduardo)
